@@ -72,14 +72,4 @@ The project generates:
 - sensitivity_analysis.csv: key assumption sensitivity results
 - executive_summary.md: management-ready summary report
 
-## Resume Bullets
 
-Green Energy Business Build Strategy | Python, Excel, Financial Modeling, Market Research 2025
-
-- Built a market-entry model for EV charging infrastructure expansion across Indian cities, ranking locations using demand potential, policy support, competition, and utilization indicators.
-- Developed a driver-based financial model estimating capex, revenue, EBITDA, ROI, and payback period across conservative, balanced, and aggressive expansion scenarios.
-- Automated sensitivity analysis across pricing, utilization, electricity cost, and capex assumptions to identify priority cities and key profitability levers.
-
-## Executive Framing
-
-This project is designed to simulate a strategy consulting-style market-entry recommendation. It combines commercial intuition with a simple, robust modeling framework to help assess where to prioritize capital deployment for renewable energy and EV infrastructure in India.
